@@ -1,0 +1,21 @@
+/**
+ * TBB Page Popups - Admin Styles
+ */
+
+.tbb-popup-metabox {
+    padding: 10px 0;
+}
+
+.tbb-popup-metabox label {
+    font-weight: 500;
+}
+
+.tbb-popup-metabox .description {
+    display: block;
+    margin-top: 5px;
+    font-style: italic;
+    color: #666;
+}
+
+/* Settings page styling is inline in admin-settings.php */
+
